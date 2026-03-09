@@ -1,35 +1,19 @@
-import { Stack } from "expo-router";
-import { Alert, ScrollView } from "react-native";
-import { Avatar, Button, Card } from "react-native-paper";
-import data from "../../data.json";
+import { Link, Stack } from 'expo-router';
+import { View, Text, Pressable } from 'react-native';
 
-export default function Index() {
+export default function App() {
   return (
     <>
-      <Stack.Screen options={{ title: "User List" }} />
-
-      <ScrollView>
-        {data.map((users, index) => (
-          <Card key={index} style={{ margin: 10 }}>
-            <Card.Title
-              title={users.name}
-              subtitle={users.email}
-              left={() => (
-                <Avatar.Image size={50} source={{ uri: users.photo_url }} />
-              )}
-            />
-
-            <Card.Actions>
-              <Button
-                mode="contained"
-                onPress={() => Alert.alert("User", users.name)}
-              >
-                View Profile
-              </Button>
-            </Card.Actions>
-          </Card>
-        ))}
-      </ScrollView>
+      <Stack.Screen options={{ title: "Welcome" }} />
+      <View style={{ flex: 1, alignItems: "center", justifyContent: "center" }}>
+        <Link href="/home" asChild>
+          <Pressable style={{ padding: 20, backgroundColor: '#007AFF', borderRadius: 10 }}>
+            <Text style={{ color: 'white', fontWeight: 'bold', fontSize: 18 }}>
+              GO TO NAVIGATION LIST
+            </Text>
+          </Pressable>
+        </Link>
+      </View>
     </>
   );
 }

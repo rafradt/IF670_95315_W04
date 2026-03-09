@@ -2,29 +2,33 @@ import { StyleSheet } from "react-native";
 
 const styles = StyleSheet.create({
   container: {
-    backgroundColor: "#fff",
-    alignItems: "center",
-    justifyContent: "center",
-    padding: 5,
-    display: "flex",
+    flex: 1,
+    backgroundColor: "#f5f5f5",
+    padding: 10,
   },
   card: {
-    borderWidth: 1,
-    borderColor: "black",
-    borderRadius: 8,
+    marginBottom: 12,
+    borderRadius: 10,
+    elevation: 3,
+    backgroundColor: "white",
+  },
+  cardContent: {
     flexDirection: "row",
     alignItems: "center",
-    padding: 8,
-    width: 325,
-    gap: 8,
+    padding: 15,
   },
-  avatar: {
-    width: 75,
-    height: 75,
-    borderRadius: 999,
+  textContainer: {
+    marginLeft: 15,
+    flex: 1,
   },
-  boldText: {
+  textName: {
     fontWeight: "bold",
+    fontSize: 17,
+    color: "#000000",
+  },
+  textEmail: {
+    fontSize: 14,
+    color: "#555555",
   },
 });
 
